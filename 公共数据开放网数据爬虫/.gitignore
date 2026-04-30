@@ -1,0 +1,22 @@
+# OMC (oh-my-claude) internal files
+.omc/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+work-env/
+
+# Data outputs (generated files)
+data/*.csv
+data/.catalog_checkpoint.json
+
+# Crawler logs
+*.log
+crawl_*.log
+
+# IDE
+.DS_Store
+*.swp
+data/.detail_fetch_checkpoint.json

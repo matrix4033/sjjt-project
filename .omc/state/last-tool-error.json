@@ -1,7 +1,0 @@
-{
-  "tool_name": "Bash",
-  "tool_input_preview": "{\"command\":\"gh repo create sjjt-project --public --source=. --remote=origin --push 2>&1\",\"timeout\":60000,\"description\":\"Create repo from current directory with push\"}",
-  "error": "Exit code 1\ncurrent directory is not a git repository. Run `git init` to initialize it",
-  "timestamp": "2026-04-30T02:59:59.187Z",
-  "retry_count": 4
-}

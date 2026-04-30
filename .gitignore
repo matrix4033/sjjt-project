@@ -16,3 +16,6 @@ __pycache__/
 .vscode/
 *.swp
 *.swo
+
+# OMC runtime state
+.omc/
