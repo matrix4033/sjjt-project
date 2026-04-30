@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"conda activate work-env && python3.11 -c \\\"\\nfrom docx import Document\\ndoc = Document('/Users/rapa/Desktop/PROJECTS/STTJ/公共数据开放治理月度报告/doc/开放数据治理报告模板_V2.docx')\\nfor para in doc.paragraphs:...",
+  "error": "Exit code 127\n(eval):1: command not found: python3.11",
+  "timestamp": "2026-04-05T08:22:41.181Z",
+  "retry_count": 4
+}
